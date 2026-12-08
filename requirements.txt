@@ -1,0 +1,3 @@
+highrise-bot-sdk
+flask
+openai>=2.0.0
