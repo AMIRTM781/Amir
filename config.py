@@ -1,6 +1,6 @@
 # Edit this file in GitHub.
 # Must be your exact Highrise username, not your display name if they differ.
-OWNER_USERNAME = "PUT_YOUR_HIGHRISE_USERNAME_HERE"
+OWNER_USERNAME = "43.93"
 
 # AI response settings
 AI_MODEL_DEFAULT = "gpt-4.1-mini"
